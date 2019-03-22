@@ -1,8 +1,8 @@
 # Installation
 ## OpenMP Installation
-### MAC OSX
+### Mac OS X
 
-The clang of MacOS doesn't have built in support for OpenMP. You may have to reinstall the gcc using
+The clang of Mac OS doesn't have built in support for OpenMP. You may have to reinstall the gcc using
 `brew reinstall gcc`<br>
 Then you have to link to the installed path by modifying your $PATH variable. Or you can forcefully create the symbolic links if asked while reinstalling gcc. To do so, run 
 `brew link --overwrite gcc` <br>
@@ -22,6 +22,6 @@ In the makefile inside the **lcs** folder, please change the **CC** value (name 
 # Datasets
 
 # How to Run?
-### Prepare the Input
-### Executiong
-### Understanding the output
+## Prepare the Input
+## Execution
+## Understanding the output
