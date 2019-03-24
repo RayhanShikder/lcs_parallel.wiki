@@ -20,7 +20,8 @@ To use OpenMP in Visual Studio look here [OpenMP in Visual C++](https://docs.mic
 
 # Datasets
 The **Data** directory contains the datasets used to evaluate our tool. All the data files consist of three sequences. The first two are the sequences to compare between, and the third sequence denotes the unique characters of a sequence (e.g., **ATCG** in this case). The first three lines of every data file consist of the lengths of these three sequences followed by the sequence strings themselves in the next three lines.<br>
-Two different datasets were used for this purpose. One is a simulated data downloaded from [Here](http://www.faculty.ucr.edu/~mmaduro/random.htm)  (the GC content was changed for each sequence downloaded) . The dataset descriptions are given below.
+Two different datasets were used for this purpose. <br>
+1. The first one is a simulated data (inside the **simulated** directory) downloaded from [Here](http://www.faculty.ucr.edu/~mmaduro/random.htm)  (the GC content was changed for each sequence downloaded) . The dataset descriptions are given below.
 
 | File names / Lengths | Length of 1st Sequence (bp) | Length of 2nd Sequence (bp) |
 |:--------------------:|:---------------------------:|:---------------------------:|
@@ -35,6 +36,7 @@ Two different datasets were used for this purpose. One is a simulated data downl
 |         9.txt        |            32768            |            32767            |
 |        10.txt        |            65536            |            65535            |
 |        11.txt        |            131072           |            131071           |
+
 # How to Run?
 At first, clone or download this repository. Then go to the **Tool** directory and run `make` command from Terminal/Command Prompt. This will create an executable file named `find_lcs`.
 ## Prepare the Input
