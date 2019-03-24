@@ -1,34 +1,35 @@
 # Installation
 ## OpenMP Installation
+The `gcc` compilers usually come with built-in support for **OpenMP**. However, for Mac OS you may need to change some configurations to make OpenMP working.
 ### Mac OS X
-
-The clang of Mac OS doesn't have built-in support for OpenMP. You may have to reinstall the gcc using
+While running the `make` command of this tool in your Mac, if you face `fatal error: 'omp.h' file not found` error, that means the version of `clang` in your PC doesn't support **OpenMP**. If you do not see any error, you are good to go. If you get the error, you may have to reinstall the `gcc` using
 `brew reinstall gcc`<br>
-Then you have to link to the installed path by modifying your $PATH variable. Or you can forcefully create the symbolic links if asked while reinstalling gcc. To do so, run 
+Then you have to link to the installed path by modifying your $PATH variable. Or you can forcefully create the symbolic links (if asked) while reinstalling gcc. To do so, run 
 `brew link --overwrite gcc` <br>
 
-reference: [Installing OpenMP on Mac OS X 10.11](https://stackoverflow.com/questions/35134681/installing-openmp-on-mac-os-x-10-11)
+Now to use **OpenMP** you have to specify the proper gcc compiler (e.g., `gcc`, or `gcc-7`, or `gcc-8`), which supports **OpenMP**. 
+In the `makefile` inside the **Tool** directory, please change the **CC** value (name of the compiler) to the specific name of the compiler (e.g., `gcc`, or `gcc-7`, or `gcc-8`).<br>
+Reference: [Installing OpenMP on Mac OS X 10.11](https://stackoverflow.com/questions/35134681/installing-openmp-on-mac-os-x-10-11)
 
-### Others
-The gcc compilers in **Linux** come with built-in support for OpenMP. So, you do not need to do anything there. <br>
-For **Windows** you may need to install a suitable version of gcc to use OpenMP. You can look at the following reference.
+### Linux, Windows
+The `gcc` compilers in **Linux** come with built-in support for **OpenMP**. So, you do not need to do anything there. <br>
+For **Windows** you may need to install a suitable version of `gcc` to use **OpenMP**. You can look at the following reference.
 [Getting started with openMP. install on windows](https://stackoverflow.com/questions/11079586/getting-started-with-openmp-install-on-windows)<br>
 To use OpenMP in Visual Studio look here [OpenMP in Visual C++](https://docs.microsoft.com/en-us/previous-versions/visualstudio/visual-studio-2010/tt15eb9t(v=vs.100))
 
-## Changing the makefile
-Now to use OpenMP you have to specify the proper gcc compiler (e.g., gcc, or gcc-7, or gcc-8), which supports OpenMP. 
-In the makefile inside the **lcs** folder, please change the **CC** value (name of the compiler) to the specific name of the compiler (e.g., gcc, or gcc-7, or gcc-8).<br>
 
 # Datasets
+The **Data** directory contains the datasets used to evaluate our tool. All the data files consist of three sequences. The first two are the sequences to compare between, and the third sequence denotes the unique characters of a sequence (e.g., **ATCG** in this case). The first three lines of every data file consist of the lengths of these three sequences followed by the sequence strings themselves in the next three lines.<br>
+Two different datasets were used for this purpose. One is a simulated data downloaded from [Here](http://www.faculty.ucr.edu/~mmaduro/random.htm). The dataset descriptions are given below.
 
 # How to Run?
 At first, clone or download this repository. Then go to the **Tool** directory and run `make` command from Terminal/Command Prompt. This will create an executable file named `find_lcs`.
 ## Prepare the Input
-At first get the sequence files (e.g., FASTA) to compare from a convenient source (e.g., [NCBI](https://www.ncbi.nlm.nih.gov/), [Simulated Data from UCR](http://www.faculty.ucr.edu/~mmaduro/random.htm) etc.). Make sure the files consist of only nucleotide bases (A, T, C, or G). Therefore, you may need to remove the description lines (lines started with a `>`), and any other characters (newline character, whitespaces etc.) from the file.<br>
+At first get the sequence files (e.g., FASTA) to compare from a convenient source (e.g., [NCBI](https://www.ncbi.nlm.nih.gov/), [Simulated Data from UCR](http://www.faculty.ucr.edu/~mmaduro/random.htm) etc.). Make sure the files consist of only nucleotide bases (**A**, **T**, **C**, or **G**). Therefore, you may need to remove the description lines (lines started with a `>`), and any other characters (newline character, whitespaces etc.) from the file.<br>
 After collecting the sequence files and removing unnecessary characters from it, create the input text file in the following manner.
 1. Put the sequence lengths (as integer value) of the two sequences in two lines. 
 2. Then put the sequence length of unique characters (4) in the third line.
-3. After that, put the sequence strings in three consecutive lines. The first two lines are for the sequences to compare, and the third lines will be for the unique characters (in this case ATCG).
+3. After that, put the sequence strings in three consecutive lines. The first two lines are for the sequences to compare, and the third lines will be for the unique characters (in this case **ATCG**).
 
 Following is an example of a small input file (`dummy_input.txt`) where the first sequence consists of 16 base pairs, and the second sequence consists of 15 base pairs.<br>
 <pre>16
