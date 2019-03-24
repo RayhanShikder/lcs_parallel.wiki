@@ -22,11 +22,19 @@ To use OpenMP in Visual Studio look here [OpenMP in Visual C++](https://docs.mic
 The **Data** directory contains the datasets used to evaluate our tool. All the data files consist of three sequences. The first two are the sequences to compare between, and the third sequence denotes the unique characters of a sequence (e.g., **ATCG** in this case). The first three lines of every data file consist of the lengths of these three sequences followed by the sequence strings themselves in the next three lines.<br>
 Two different datasets were used for this purpose. One is a simulated data downloaded from [Here](http://www.faculty.ucr.edu/~mmaduro/random.htm)  (the GC content was changed for each sequence downloaded) . The dataset descriptions are given below.
 
-|      Lengths/File names     | 1.txt | 2.txt | 3.txt | 4.txt | 5.txt | 6.txt | 7.txt | 8.txt | 9.txt | 10.txt | 11.txt |
-|:---------------------------:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|-------|--------|--------|
-| Length of 1st Sequence (bp) |  128  |  256  |  512  |  1024 |  2048 |  4096 |  8192 | 16384 | 32768 | 65536  | 131072 |
-| Length of 2nd Sequence (bp) |  127  |  255  |  511  |  1023 |  2047 |  4095 |  8191 | 16383 | 32767 | 65535  | 131071 |
-
+| File names / Lengths | Length of 1st Sequence (bp) | Length of 2nd Sequence (bp) |
+|:--------------------:|:---------------------------:|:---------------------------:|
+|         1.txt        |             128             |             127             |
+|         2.txt        |             256             |             255             |
+|         3.txt        |             512             |             511             |
+|         4.txt        |             1024            |             1023            |
+|         5.txt        |             2048            |             2047            |
+|         6.txt        |             4096            |             4095            |
+|         7.txt        |             8192            |             8191            |
+|         8.txt        |            16384            |            16383            |
+|         9.txt        |            32768            |            32767            |
+|        10.txt        |            65536            |            65535            |
+|        11.txt        |            131072           |            131071           |
 # How to Run?
 At first, clone or download this repository. Then go to the **Tool** directory and run `make` command from Terminal/Command Prompt. This will create an executable file named `find_lcs`.
 ## Prepare the Input
