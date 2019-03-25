@@ -94,4 +94,4 @@ Total time taken: 151.670372 seconds
 
 </pre>
 
-Please note that, with the increase of sequence lengths the parallel results performs significantly better which can be verified by running larger data files from Data directory.
+N.B. With the increase of sequence lengths and number of threads, the timings of the parallel program improve significantly.
