@@ -39,18 +39,18 @@ Two different datasets were used for this purpose. <br>
 
 2. The second dataset (inside **real_data** directory) consists of real DNA sequences of viruses and eukaryotes. The first 8 files consist of virus genomes whereas, the last 2 files consist of genomes of entire chromosomes of two eukaryotes.
 
-| File names / Sequences |                   Sequence 1                  |                      Sequence 2                     |
-|:----------------------:|:---------------------------------------------:|:---------------------------------------------------:|
-|          1.txt         |      Potato spindle tuber viroid (360 bp)     |         Tomato apical stunt viroid (359 bp)         |
-|          2.txt         |   Rottboellia yellow mottle virus (4194 bp)   |            Carrot mottle virus (4193 bp)            |
-|          3.txt         |        Rehmannia mosaic virus (6395 bp)       |            Tobacco mosaic virus (6395 bp)           |
-|          4.txt         |            Potato virus A (9588 bp)           |           Soybean mosaic virus N (9585 bp)          |
-|          5.txt         |          Chicken megrivirus (9566 bp)         |           Chicken picornavirus 4 (9564 bp)          |
-|          6.txt         | Microbacterium phage VitulaEligans (17534 bp) | Rhizoctonia cerealis alphaendornavirus 1 (17486 bp) |
-|          7.txt         |     Lucheng Rn rat coronavirus (28763 bp)     |        Helicobacter phage Pt1918U (28760 bp)        |
-|          8.txt         |      Lactococcus phage ASCC368 (32276 bp)     |   Uncultured Mediterranean phage uvMED (32133 bp)   |
-|          9.txt         |                     32768                     |                        32767                        |
-|         10.txt         |                     65536                     |                        65535                        |
+| File names / Sequences |                    Sequence 1                   |                      Sequence 2                     |
+|:----------------------:|:-----------------------------------------------:|:---------------------------------------------------:|
+|          1.txt         |       Potato spindle tuber viroid (360 bp)      |         Tomato apical stunt viroid (359 bp)         |
+|          2.txt         |    Rottboellia yellow mottle virus (4194 bp)    |            Carrot mottle virus (4193 bp)            |
+|          3.txt         |         Rehmannia mosaic virus (6395 bp)        |            Tobacco mosaic virus (6395 bp)           |
+|          4.txt         |             Potato virus A (9588 bp)            |           Soybean mosaic virus N (9585 bp)          |
+|          5.txt         |           Chicken megrivirus (9566 bp)          |           Chicken picornavirus 4 (9564 bp)          |
+|          6.txt         |  Microbacterium phage VitulaEligans (17534 bp)  | Rhizoctonia cerealis alphaendornavirus 1 (17486 bp) |
+|          7.txt         |      Lucheng Rn rat coronavirus (28763 bp)      |        Helicobacter phage Pt1918U (28760 bp)        |
+|          8.txt         |       Lactococcus phage ASCC368 (32276 bp)      |   Uncultured Mediterranean phage uvMED (32133 bp)   |
+|          9.txt         | Athene Cunicularia (Chromosome- 25, 1505370 bp) |  Bombus Terrestris (Chromosome- LG B18, 3078061 bp) |
+|         10.txt         | Athene Cunicularia (Chromosome- 25, 1505370 bp) | Bombus Terrestris (Chromosome- LG B01, 16199981 bp) |
 
 # How to Run?
 At first, clone or download this repository. Then go to the **Tool** directory and run `make` command from Terminal/Command Prompt. This will create an executable file named `find_lcs`.
