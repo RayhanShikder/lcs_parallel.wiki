@@ -1,1 +1,1 @@
-If you have any questions please contact the author by email at shikderr@myumanitoba.ca
+If you have any questions, please contact the author by email at shikderr@myumanitoba.ca
