@@ -94,4 +94,4 @@ Total time taken: 151.670372 seconds
 
 </pre>
 
-Please note that, the timing achieved in the above example is for very small datasets where fewer number of threads  are used. With the increase of sequence lengths the parallel results performs significantly better which can be verified by running other data files from Data directory.
+Please note that, with the increase of sequence lengths the parallel results performs significantly better which can be verified by running larger data files from Data directory.
