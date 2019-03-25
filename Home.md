@@ -37,7 +37,7 @@ Two different datasets were used for this purpose. <br>
 |        10.txt        |            65536            |            65535            |
 |        11.txt        |            131072           |            131071           |
 
-2. The second dataset (inside **real_data** directory) consists of real DNA sequences of viruses and eukaryotes.
+2. The second dataset (inside **real_data** directory) consists of real DNA sequences of viruses and eukaryotes. The first 8 files consist of virus genomes whereas, the last 2 files consist of genomes of entire chromosomes of two eukaryotes.
 
 | File names / Sequences |                   Sequence 1                  |                      Sequence 2                     |
 |:----------------------:|:---------------------------------------------:|:---------------------------------------------------:|
