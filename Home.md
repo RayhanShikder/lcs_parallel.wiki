@@ -96,5 +96,4 @@ Total time taken: 151.670372 seconds
 
 N.B. With the increase of sequence lengths and number of threads, the timings of the parallel program improve significantly.
 
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Z7lCwoCd97Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![Tutorial on How to Use an OpenMP-based LCS Tool](https://imgur.com/SRhVUBe)](https://youtu.be/StTqXEQ2l-Y?t=35s )
