@@ -76,7 +76,7 @@ This will use the `dummy_input.txt` file as your input and write the output in o
 N.B. This will use the **maximum number of threads** available in your PC.
 
 ## Understanding the output
-After the completion of the execution, one can find the output of in the `output.txt` file. The output consists of three parts. The first part provides a summary of the input sequences. The second part provides the number of threads, LCS length, and the total time taken (in seconds) for the parallel program. Following is the output file by using the `../data/simulated/11.txt` file as input and using 4 threads for parallelization.
+After the completion of the execution, one can find the output of in the `output.txt` file. The output consists of three parts. The first part provides a summary of the input sequences. The second part provides the number of threads, LCS length, parcentage of match between the two sequences, and the total time taken (in seconds) for the  program. Following is the output file by using the `../data/simulated/11.txt` file as input and using 4 threads for parallelization.
 <pre>
 
 Your input file: ../data/simulated/11.txt
@@ -86,6 +86,7 @@ Length of sequence 2: 131071 bp
 ######## Results ########
 Number of threads used: 4
 Length of the LCS is: 127963
+97.63% of the first sequence matches with second one
 Total time taken: 112.497263 seconds
 
 </pre>
